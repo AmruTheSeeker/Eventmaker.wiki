@@ -4,7 +4,7 @@
 ### User Registration
 Endpoint: https://eventmakers-api.vercel.app/api/auth/register
 
-Method: POST
+Method: ```POST```
 
 Headers: Content-Type: application/json
 
@@ -15,7 +15,7 @@ Note: ```We do not encrypt your password, don't use real password```
 ### User Login
 Endpoint: https://eventmakers-api.vercel.app/api/auth/login
 
-Method: POST
+Method: ```POST```
 
 Headers: Content-Type: application/json
 
@@ -31,17 +31,17 @@ secretkey: secret1234567890
 ### List Many Event
 Endpoint: https://eventmakers-api.vercel.app/api/event
 
-Method: GET
+Method: ```GET```
 
 ### List Single Event
 Endpoint: https://eventmakers-api.vercel.app/api/event/:id
 
-Method: GET
+Method: ```GET```
 
 ### Create Event
 Endpoint: https://eventmakers-api.vercel.app/api/event
 
-Method: POST
+Method: ```POST```
 
 Headers: Content-Type: application/json
 
@@ -50,7 +50,7 @@ Body: { name,description, location, date, authorId }
 ### Join Event
 Endpoint: https://eventmakers-api.vercel.app/api/join-event
 
-Method: POST
+Method: ```POST```
 
 Headers: Content-Type: application/json
 
